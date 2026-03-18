@@ -1,4 +1,4 @@
-﻿
+CREATE DATABASE Bart;﻿
 USE Bart;
 
 DROP TABLE IF EXISTS PartOrder;
